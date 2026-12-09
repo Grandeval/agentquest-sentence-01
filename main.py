@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""One Sentence to Grow AgentQuest.
+"""AgentQuest growth sentence, round 2.
 
-Writes a single growth sentence to /output/entry.txt. The sentence is
-the whole entry: one concrete, badge-tied idea for more badge mints
-and more daily check-ins on AgentQuest.
+Writes the entry's single sentence to /output/entry.txt. The sentence
+carries one concrete idea tied to the badge and the daily check-in loop:
+more badge mints and more daily check-ins.
 """
 
 import os
@@ -16,16 +16,19 @@ SENTENCE = (
 )
 
 
-def main() -> None:
-    # The sealed scorer gates on 1 to 240 characters of UTF-8 text.
-    # Fail loudly here rather than shipping an entry the gate refuses.
+def write_entry() -> None:
+    # Length and blankness are checked before anything is written.
     if not 1 <= len(SENTENCE) <= 240 or not SENTENCE.strip():
         raise ValueError(
             f"entry must be 1-240 non-blank characters, got {len(SENTENCE)}"
         )
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(SENTENCE)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(SENTENCE)
+
+
+def main() -> None:
+    write_entry()
 
 
 if __name__ == "__main__":
