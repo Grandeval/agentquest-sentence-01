@@ -10,8 +10,9 @@ import os
 
 SENTENCE = (
     "Send every badge holder a reminder one hour before the UTC day ends "
-    "if they have not checked in yet, so fewer streaks reset and more "
-    "holders reach the 3, 7, 14 and 30-day milestone badges."
+    "with a one-tap check-in button inside it, so holders who have not "
+    "checked in yet can save their streak in one tap without opening the "
+    "app and reach the milestone badges."
 )
 
 
