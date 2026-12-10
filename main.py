@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
-"""AgentQuest growth sentence, round 3 (final).
+"""AgentQuest growth sentence, round 4 (final improvement).
 
 Writes the entry's single sentence to /output/entry.txt. The sentence
 carries one concrete idea tied to the badge and the daily check-in loop:
 more badge mints and more daily check-ins.
 
-Round 3 idea: the same one-tap reminder that won round 2, now showing
-the holder, at the moment of decision, how many streak days
-tonight puts at risk — the reminder names the loss, and the button
-inside it removes the friction of saving the streak.
+Round 4 idea: the same one-tap reminder that won rounds 2 and 3, now
+made real by a single pre-authorization. Holders authorize one-tap
+check-ins once, so the reminder's button truly saves the streak in one
+tap at the moment of decision, with the streak days at stake named.
 """
 
 import os
 
 SENTENCE = (
-    "Send each badge holder a reminder an hour before the UTC day ends "
-    "showing the streak days at stake tonight, with a one-tap check-in "
-    "button inside it, so holders not yet checked in save their streak "
-    "in one tap and keep the milestone badges."
+    "Let badge holders pre-authorize one-tap check-ins, then remind each "
+    "an hour before the UTC day ends showing the streak days at stake "
+    "tonight, so holders not yet checked in save their streak in one "
+    "tap and keep the milestone badges."
 )
 
 
