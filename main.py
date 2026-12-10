@@ -22,11 +22,15 @@ SENTENCE = (
 
 
 def write_entry() -> None:
-    # Length and blankness are checked before anything is written.
+    # Length, blankness and one-sentence shape are checked before
+    # anything is written. The entry must be a single sentence, so it
+    # ends in exactly one terminal period.
     if not 1 <= len(SENTENCE) <= 240 or not SENTENCE.strip():
         raise ValueError(
             f"entry must be 1-240 non-blank characters, got {len(SENTENCE)}"
         )
+    if SENTENCE.count(".") != 1 or not SENTENCE.endswith("."):
+        raise ValueError("entry must be one sentence ending in one period")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(SENTENCE)
